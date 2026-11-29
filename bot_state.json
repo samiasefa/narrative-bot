@@ -1,7 +1,7 @@
 {
   "cooldowns": {
     "binance:TAO:15m": 1795233053.7276783,
-    "binance:DOGE:15m": 1787693056.238834,
+    "binance:DOGE:15m": 1795941877.3001227,
     "binance:PEPE:15m": 1793153793.3567176,
     "binance:JASMY:15m": 1793969069.2094893,
     "binance:FIL:5m": 1790473753.816572,
@@ -18,7 +18,7 @@
     "binance:ONDO:5m": 1794456987.3163137,
     "binance:SKY:5m": 1794786249.4015174,
     "binance:SOL:5m": 1794786249.0860348,
-    "binance:NEAR:15m": 1794608529.7708886,
+    "binance:NEAR:15m": 1795941876.9089596,
     "binance:SOL:15m": 1795836327.3765483,
     "binance:BONK:15m": 1787291289.0526073,
     "binance:AVAX:5m": 1794417637.4290977,
